@@ -1,0 +1,12 @@
+com\workspace\saas\domain\enums\SubscriptionPlanId.class
+com\workspace\saas\domain\enums\Permission.class
+com\workspace\saas\ProjectManagementSaasApplication.class
+com\workspace\saas\domain\enums\TaskStatus.class
+com\workspace\saas\domain\enums\ProjectStatus.class
+com\workspace\saas\domain\enums\BillingCycle.class
+com\workspace\saas\domain\enums\ActivityEntityType.class
+com\workspace\saas\domain\enums\MemberStatus.class
+com\workspace\saas\domain\enums\PriorityLevel.class
+com\workspace\saas\domain\enums\NotificationType.class
+com\workspace\saas\domain\enums\InvoiceStatus.class
+com\workspace\saas\domain\enums\WorkspaceRole.class

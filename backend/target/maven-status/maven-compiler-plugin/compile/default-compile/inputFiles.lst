@@ -1,0 +1,12 @@
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\domain\enums\ActivityEntityType.java
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\domain\enums\BillingCycle.java
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\domain\enums\InvoiceStatus.java
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\domain\enums\MemberStatus.java
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\domain\enums\NotificationType.java
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\domain\enums\Permission.java
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\domain\enums\PriorityLevel.java
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\domain\enums\ProjectStatus.java
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\domain\enums\SubscriptionPlanId.java
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\domain\enums\TaskStatus.java
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\domain\enums\WorkspaceRole.java
+C:\eyproject\project-management-saas\backend\src\main\java\com\workspace\saas\ProjectManagementSaasApplication.java
